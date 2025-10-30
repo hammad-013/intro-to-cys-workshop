@@ -1,0 +1,4 @@
+- Introduction to Cyber security (What is cyber security, why it matters, famous attacks, CIA Triad) - 15 min
+- common protocols (networking+hands-on)  - 45-50 min
+- What is Offensive Security? - 15 min![[Pasted image 20251014105859.png]]
+-  book lab tasks (pentesting+crypto-intro) - 30 min
